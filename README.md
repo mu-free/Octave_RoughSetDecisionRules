@@ -10,10 +10,11 @@ The primary end-use function is **decision.m**.  It takes two inputs.
   a restricted set of predictor features, trim those columns out of your data matrix before feeding to decision.m.  
 - The output for now is in a very crude form with each row representing a valid decision rule.
   
-Aside from decision rules, the ability to find reducts with **redux.m** may be useful for other things.  
-
+Aside from decision rules, the ability to find reducts with **redux.m** may be useful for other things.
+The other .m files (**discernMat.m**, **manyindices.m**, **roughSets.m**) are called on by **decision.m**.    
+  
 The approach is based on representing a conjunction of a subset of features
-(i.e. a typical entry in the discernability matrix) as a 0/1 row vector.  
+(i.e. a typical entry in the discernability matrix) as a 0/1 row vector.
 The process of reducing a discernability function down to its disjunctive normal form
 is hacked and brute-forced using Octave/Matlab matrix algebra as best I could.  
 I can't imagine it would scale to large data very well.
